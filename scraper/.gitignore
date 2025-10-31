@@ -1,5 +1,5 @@
-pdfs/
 venv/
-results/
+# pdfs/
+# results/
 .env
 __pycache__/
