@@ -2,6 +2,8 @@
 
 This Python script extracts text from Consensus PDFs and stores the content in a Supabase database.
 
+Keep in mind that `main.py` works specifically for Consensus-style PDFs. If you want to use it for other types of PDFs, you'll need to modify the code.
+
 ## Setup
 
 1. Create a virtual environment:
@@ -19,7 +21,7 @@ source venv/bin/activate
 2. Install dependencies:
 
 ```bash
-pip -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Functionality
